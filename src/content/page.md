@@ -17,9 +17,7 @@ if you want to read it, here are three ways you can :)
 
 ---
 
-## pdf {#pdf}
-
-1. as a pdf, for free!
+## <span id="pdf"></span>1. as a pdf, for free!
 
 yes, totally free! i only ask that you join my mailing list:
 
@@ -34,9 +32,7 @@ finally, i also read and respond to emails i get thru substack! it’s a great w
 
 ---
 
-## ebook {#ebook}
-
-2. as an ebook, for a reasonable price
+## <span id="ebook"></span>2. as an ebook, for a reasonable price
 
 The Last Human is available on all major ebook platforms for the modest price of $3.99 USD. enjoy it conveniently on your favorite ebook reader, on your commute, an annoying flight, or anywhere else you like:
 
@@ -45,9 +41,7 @@ The Last Human is available on all major ebook platforms for the modest price of
 
 ---
 
-## print {#print}
-
-3. as a paperback, if you really like it!
+## <span id="print"></span>3. as a paperback, if you really like it!
 
 if you really love my book (or you really like paper), you can get a physical copy as well for $18 USD! click below for the checkout page:
 
@@ -58,7 +52,7 @@ if you like me, buying a paper copy is a great way to support my work—and if w
 
 ---
 
-## socials {#socials}
+## <span id="socials"></span>socials
 
 thank you so much for visiting! you probably got here thru my social media, but here are links to everywhere i’m active in case you missed it:
 
