@@ -4,12 +4,13 @@ import { Content as PageContent } from '../content/page.md';
 ---
 
 <Base title="The Last Human — Autumn Li">
-  <nav aria-label="Sections" class="jump-nav">
-    <a href="#pdf">pdf</a>
-    <a href="#ebook">ebook</a>
-    <a href="#print">print</a>
-    <a href="#socials">socials</a>
-  </nav>
+  <header class="cover-wrap">
+    <img
+      src="/cover.jpg"
+      alt="The Last Human by Autumn Li book cover"
+      class="book-cover"
+    />
+  </header>
 
   <article class="prose">
     <PageContent />
@@ -17,13 +18,32 @@ import { Content as PageContent } from '../content/page.md';
 </Base>
 
 <style>
-  .jump-nav {
+  .cover-wrap {
+    margin-bottom: 1.75rem;
+  }
+
+  .book-cover {
+    display: block;
+    width: min(230px, 62vw);
+    height: auto;
+    margin: 0 auto;
+    border-radius: 6px;
+    border: 1px solid rgba(240, 123, 72, 0.28);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
+  }
+
+  .prose :global(.jump-nav) {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 0.5rem 1.25rem;
-    margin-bottom: 2rem;
-    font-size: 0.98rem;
+    gap: 0.65rem 1.35rem;
+    margin: 1.4rem auto 1.65rem;
+    padding: 0.65rem 1rem;
+    max-width: fit-content;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    font-size: 1.05rem;
+    letter-spacing: 0.03em;
   }
 
   .prose :global(hr) {

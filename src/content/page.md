@@ -2,6 +2,13 @@ hi, i’m autumn~
 
 i wrote a book called The Last Human. it’s a queer sci-fi romance that’s existential, heartbreaking, and morally complex. fun!
 
+<nav aria-label="Sections" class="jump-nav">
+  <a href="#pdf">pdf</a>
+  <a href="#ebook">ebook</a>
+  <a href="#print">print</a>
+  <a href="#socials">socials</a>
+</nav>
+
 full synopsis:
 
 As Earth is consumed by a deadly yellow fog, a lonely, awkward scientist must find a way for herself and her not-quite-girlfriend to escape the planet. Her name is Cassandra Kasparova Wong, and luckily for her, she is an employee at StarSeed Xponential, the company developing humanity’s last-ditch effort to survive by establishing a colony on Mars. Less luckily, however, she was not one of the few employees to receive a ticket to the colony, meaning she will be left to die on Earth with the rest of humanity. With the help of her friends, who themselves have tickets, Cassandra must navigate the social labyrinth of American corporatism to find salvation for herself and her lover. But as her desperation to survive increases, she risks fracturing the very love that makes her life worth living. To what lengths will Cassandra go for the sake of her self-preservation? And what will she lose along the way?
