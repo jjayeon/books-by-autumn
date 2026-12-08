@@ -46,6 +46,7 @@ const { title = "Books by Autumn Li" } = Astro.props;
   body {
     margin: 0;
     min-height: 100vh;
+    text-align: center;
     background-color: var(--bg-space);
     background-image:
       linear-gradient(to bottom, transparent 55%, rgba(217, 83, 47, 0.16) 86%, rgba(92, 29, 17, 0.35) 100%),
@@ -65,6 +66,31 @@ const { title = "Books by Autumn Li" } = Astro.props;
     font-family: "Newsreader", Georgia, "Times New Roman", serif;
     font-size: 1.08rem;
     line-height: 1.7;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background:
+      linear-gradient(
+        180deg,
+        rgba(240, 123, 72, 0.34) 0%,
+        rgba(176, 58, 30, 0.55) 38%,
+        var(--mars-deep) 100%
+      );
+    clip-path: polygon(
+      0% 88%,
+      18% 84%,
+      38% 89%,
+      62% 83%,
+      82% 87%,
+      100% 82%,
+      100% 100%,
+      0% 100%
+    );
   }
 
   main {
