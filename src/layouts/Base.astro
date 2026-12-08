@@ -10,6 +10,26 @@ const { title = "Books by Autumn Li" } = Astro.props;
     <title>{title}</title>
   </head>
   <body>
-    <slot />
+    <main>
+      <slot />
+    </main>
   </body>
 </html>
+
+<style is:global>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+  }
+
+  main {
+    max-width: 60ch;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem;
+  }
+</style>
