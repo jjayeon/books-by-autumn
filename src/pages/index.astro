@@ -1,16 +1,41 @@
 ---
+import Base from '../layouts/Base.astro';
+import { Content as HelloContent } from '../content/hello.md';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Base title="Books by Autumn Li">
+  <header>
+    <p>Autumn Li</p>
+    <nav>
+      <a href="#intro">Intro</a>
+      <a href="#editions">Editions</a>
+      <a href="#links">Links</a>
+    </nav>
+  </header>
+
+  <section id="intro">
+    <h1>Book Hub</h1>
+    <HelloContent />
+  </section>
+
+  <section id="editions">
+    <h2>Formats</h2>
+    <p>Free PDF (via Substack), $3.99 Ebook, and $18 Paperback.</p>
+  </section>
+
+  <section id="links">
+    <h2>Elsewhere</h2>
+    <p>Substack and social links go here.</p>
+  </section>
+</Base>
+
+<style>
+  :global(html) {
+    scroll-behavior: smooth;
+  }
+
+  section {
+    padding: 3rem 1rem;
+    border-bottom: 1px solid #ddd;
+  }
+</style>
