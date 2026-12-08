@@ -19,11 +19,12 @@ const { title = "Books by Autumn Li" } = Astro.props;
 <style is:global>
   :root {
     --bg-space: #091118;
-    --surface: rgba(14, 24, 34, 0.82);
+    --surface: rgba(14, 24, 34, 0.84);
     --text: #f2efe9;
     --muted: #a7b3be;
     --mars-glow: #d9532f;
     --mars-warm: #f07b48;
+    --mars-deep: #3b120b;
     --earth-tint: #69a8d8;
     --border: rgba(240, 123, 72, 0.24);
   }
@@ -41,7 +42,7 @@ const { title = "Books by Autumn Li" } = Astro.props;
     min-height: 100vh;
     background-color: var(--bg-space);
     background-image:
-      linear-gradient(to bottom, transparent 62%, rgba(217, 83, 47, 0.14) 92%, rgba(92, 29, 17, 0.34) 100%),
+      linear-gradient(to bottom, transparent 55%, rgba(217, 83, 47, 0.16) 86%, rgba(92, 29, 17, 0.35) 100%),
       radial-gradient(circle at 23px 37px, rgba(242, 239, 233, 0.65) 1px, transparent 1.5px),
       radial-gradient(circle at 118px 94px, rgba(242, 239, 233, 0.4) 1px, transparent 1.4px),
       radial-gradient(circle at 67px 163px, rgba(105, 168, 216, 0.45) 1px, transparent 1.4px),
@@ -59,11 +60,37 @@ const { title = "Books by Autumn Li" } = Astro.props;
     line-height: 1.65;
   }
 
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background:
+      linear-gradient(
+        180deg,
+        rgba(240, 123, 72, 0.34) 0%,
+        rgba(176, 58, 30, 0.55) 38%,
+        var(--mars-deep) 100%
+      );
+    clip-path: polygon(
+      0% 88%,
+      18% 84%,
+      38% 89%,
+      62% 83%,
+      82% 87%,
+      100% 82%,
+      100% 100%,
+      0% 100%
+    );
+  }
+
   main {
     position: relative;
+    z-index: 1;
     max-width: 60ch;
     margin: 0 auto;
-    padding: 2.5rem 1.25rem 4rem;
+    padding: 2.5rem 1.25rem 5rem;
   }
 
   section {
