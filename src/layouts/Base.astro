@@ -48,6 +48,19 @@ const { title = "Books by Autumn Li" } = Astro.props;
     min-height: 100vh;
     text-align: center;
     background-color: var(--bg-space);
+    color: var(--text);
+    font-family: "Newsreader", Georgia, "Times New Roman", serif;
+    font-size: 1.08rem;
+    line-height: 1.7;
+  }
+
+  /* Fixed starfield + horizon glow layer */
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
     background-image:
       linear-gradient(to bottom, transparent 55%, rgba(217, 83, 47, 0.16) 86%, rgba(92, 29, 17, 0.35) 100%),
       radial-gradient(circle at 23px 37px, rgba(242, 239, 233, 0.65) 1px, transparent 1.5px),
@@ -62,19 +75,15 @@ const { title = "Books by Autumn Li" } = Astro.props;
       257px 239px,
       293px 271px,
       311px 283px;
-    background-attachment: fixed;
-    color: var(--text);
-    font-family: "Newsreader", Georgia, "Times New Roman", serif;
-    font-size: 1.08rem;
-    line-height: 1.7;
   }
 
+  /* Fixed Martian ridge floor above the stars, below main content */
   body::before {
     content: "";
     position: fixed;
     inset: 0;
     pointer-events: none;
-    z-index: 0;
+    z-index: 1;
     background:
       linear-gradient(
         180deg,
@@ -96,7 +105,7 @@ const { title = "Books by Autumn Li" } = Astro.props;
 
   main {
     position: relative;
-    z-index: 1;
+    z-index: 2;
     max-width: 60ch;
     margin: 0 auto;
     padding: 2.5rem 1.25rem 5rem;
