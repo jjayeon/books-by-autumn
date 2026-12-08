@@ -1,41 +1,54 @@
 ---
 import Base from '../layouts/Base.astro';
-import { Content as HelloContent } from '../content/hello.md';
+import { Content as PageContent } from '../content/page.md';
 ---
 
-<Base title="Books by Autumn Li">
-  <header>
-    <p>Autumn Li</p>
-    <nav>
-      <a href="#intro">Intro</a>
-      <a href="#editions">Editions</a>
-      <a href="#links">Links</a>
-    </nav>
-  </header>
+<Base title="The Last Human — Autumn Li">
+  <nav aria-label="Sections" class="jump-nav">
+    <a href="#pdf">pdf</a>
+    <a href="#ebook">ebook</a>
+    <a href="#print">print</a>
+    <a href="#socials">socials</a>
+  </nav>
 
-  <section id="intro">
-    <h1>Book Hub</h1>
-    <HelloContent />
-  </section>
-
-  <section id="editions">
-    <h2>Formats</h2>
-    <p>Free PDF (via Substack), $3.99 Ebook, and $18 Paperback.</p>
-  </section>
-
-  <section id="links">
-    <h2>Elsewhere</h2>
-    <p>Substack and social links go here.</p>
-  </section>
+  <article class="prose">
+    <PageContent />
+  </article>
 </Base>
 
 <style>
-  :global(html) {
-    scroll-behavior: smooth;
+  .jump-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1.25rem;
+    margin-bottom: 2rem;
+    font-size: 0.98rem;
   }
 
-  section {
-    padding: 3rem 1rem;
-    border-bottom: 1px solid #ddd;
+  .prose :global(hr) {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 2.25rem auto;
+    width: 45%;
+  }
+
+  .prose :global(h2) {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: var(--mars-warm);
+    font-size: 1.35rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+  }
+
+  .prose :global(.slot) {
+    margin: 1.15rem auto;
+    padding: 0.85rem 1rem;
+    max-width: 34ch;
+    border: 1px dashed var(--border);
+    border-radius: 6px;
+    color: var(--muted);
+    font-size: 0.95rem;
   }
 </style>
