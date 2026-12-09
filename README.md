@@ -1,6 +1,6 @@
 # books-by-autumn
 
-![Cover for *The Last Human*](./public/cover.jpg)
+![Cover for *The Last Human*](./public/ebook_cover.jpg)
 
 Landing page for *The Last Human*, a queer sci-fi romance that’s existential, heartbreaking, and morally complex. Check it out [here](https://books-by-autumn.li)!
 
