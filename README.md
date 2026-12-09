@@ -1,43 +1,34 @@
-# Astro Starter Kit: Minimal
+# books-by-autumn
 
-```sh
-npm create astro@latest -- --template minimal
-```
+![Cover for *The Last Human*](./public/cover.jpg)
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Landing page for *The Last Human*, a queer sci-fi romance that’s existential, heartbreaking, and morally complex. Check it out [here](https://books-by-autumn.li)!
 
-## 🚀 Project Structure
+## tech used
 
-Inside of your Astro project, you'll see the following folders and files:
+* **Astro** — Static site framework used to compile layouts and Markdown content into lightweight HTML/CSS.
+* **Markdown**   (`src/content/page.md`)— Holds the page copy, anchor jump links, and how-to-obtain sections.
+* **CSS (`src/layouts/Base.astro`)** — Handles the base layout, specific styling for jump links and social links, font choice (*Newsreader*), etc. Also contains the CSS generating the cute Martian design and starfield.
+* **GitHub Pages & GitHub Actions** — Builds the static site on Node 22 and serves it on `books-by-autumn.li`.
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+## usage notes
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+After cloning, you can navigate the project as follows:
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+* **Install dependencies:**
+  ```bash
+  npm install
+  ```
+* **Run the local dev server:**
+  ```bash
+  npm run dev
+  ```
+* **Build the static output:**
+  ```bash
+  npm run build
+  ```
+* **Preview the production build locally:**
+  ```bash
+  npm run preview
+  ```
+* **Publish to live:** Pushing commits to `main` triggers a GitHub Actions workflow that runs the Astro build and deploys the updated static files to GitHub Pages. Put briefly, push to main = commit to live, so be careful when pushing and use branches for staging.
