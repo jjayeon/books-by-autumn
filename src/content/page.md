@@ -51,7 +51,12 @@ if you like me, buying a paper copy is a great way to support my work--and if we
 
 thank you so much for visiting! you probably got here thru my social media, but all my links are here, just in case:
 
-<!-- TODO: replace with Instagram, YouTube, and TikTok links -->
-<div class="slot">[insta youtube tiktok]</div>
+  <p class="social-links">
+    <a href="https://www.instagram.com/books.by.autumn.li/" target="_blank" rel="noopener noreferrer">insta</a>
+    <span>·</span>
+    <a href="https://www.youtube.com/@books.by.autumn" target="_blank" rel="noopener noreferrer">youtube</a>
+    <span>·</span>
+    <a href="https://www.tiktok.com/@books.by.autumn.li" target="_blank" rel="noopener noreferrer">tiktok</a>
+  </p>
 
 i generally post snippets of my book for people to stumble across. i’d also love to answer your questions, if you have any. i hope to see you around--stay in touch! :)
