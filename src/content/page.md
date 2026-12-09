@@ -2,10 +2,10 @@ hi, i’m autumn~
 
 i wrote a book called The Last Human. it’s a queer sci-fi romance that’s existential, heartbreaking, and morally complex. if you want to read it, here are three ways you can :)
 
-<nav aria-label="Sections" class="jump-nav">
-  <a href="#pdf">as a pdf (free!)</a>
-  <a href="#ebook">as an ebook (cheap!)</a>
-  <a href="#print">as a paperback (support me!)</a>
+<nav class="jump-links" aria-label="Sections" class="jump-nav">
+  <a href="#pdf">pdf (free!)</a>
+  <a href="#ebook">ebook (cheap!)</a>
+  <a href="#print">paperback (support me!)</a>
 </nav>
 
 ---
@@ -38,7 +38,7 @@ enjoy it conveniently on your favorite ebook reader, on your commute, on an anno
 
 ## <span id="print"></span>3. as a paperback, if you really like it!
 
-if you really love my book (or you really like paper), you can get a physical copy as well for $18 USD! click below for the checkout page:
+if you really love my book (or you really like paper), you can get a physical copy for $18 USD! click below for the checkout page:
 
 <!-- TODO: replace with Lulu Bookstore checkout link -->
 <div class="slot">[lulu bookstore link]</div>

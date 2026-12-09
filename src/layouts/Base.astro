@@ -50,7 +50,7 @@ const { title = "Books by Autumn Li" } = Astro.props;
     background-color: var(--bg-space);
     color: var(--text);
     font-family: "Newsreader", Georgia, "Times New Roman", serif;
-    font-size: 1.08rem;
+    font-size: 1.2rem;
     line-height: 1.7;
   }
 
@@ -145,4 +145,42 @@ const { title = "Books by Autumn Li" } = Astro.props;
   a:hover {
     color: var(--text);
   }
+
+/* Jump-link row styling */
+.jump-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin: 1.25rem 0 2rem;
+}
+
+/* Jump-link row styling */
+.jump-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.2rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.jump-links a {
+  display: inline-block;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid rgba(242, 239, 233, 0.8);
+  border-radius: 999px;
+  background: rgba(235, 160, 110, 0.5);
+  color: #f6d5be;
+  text-decoration: none;
+  font-size: 1.4rem;
+  letter-spacing: 0.04em;
+  transition: background-color 150ms ease, border-color 150ms ease, transform 150ms ease;
+}
+
+.jump-links a:hover,
+.jump-links a:focus-visible {
+  background: rgba(235, 160, 110, 0.2);
+  border-color: rgba(235, 160, 110, 0.85);
+  transform: translateY(-1px);
+}
 </style>
