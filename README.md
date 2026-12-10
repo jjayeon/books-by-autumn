@@ -2,7 +2,7 @@
 
 ![Cover for *The Last Human*](./public/ebook_cover.jpg)
 
-Landing page for *The Last Human*, a queer sci-fi romance that’s existential, heartbreaking, and morally complex. Check it out [here](https://books-by-autumn.li)!
+hi, i'm autumn~ This is the landing page for *The Last Human*, a queer sci-fi romance that’s existential, heartbreaking, and morally complex. Check it out [here](https://books-by-autumn.li)!
 
 ## tech used
 
@@ -23,7 +23,7 @@ After cloning, you can navigate the project as follows:
   ```bash
   npm run dev -- --host
   ```
-    * use --host if your dev server and web browser are on different machines in the same local network (for example, if you're using the [pocket programming](https://github.com/jjayeon/pocket-programming) setup.
+    * use --host if your dev server and web browser are on different machines in the same local network (for example, if you're using the [pocket programming](https://github.com/jjayeon/pocket-programming) setup).
 
 * **Build the static output:**
   ```bash
