@@ -6,6 +6,7 @@ hi, i'm autumn~ This is the landing page for *The Last Human*, a queer sci-fi ro
 
 ## tech used
 
+* **Node (v22)**: primary JavaScript driver.
 * **Astro** — Static site framework used to compile layouts and Markdown content into lightweight HTML/CSS.
 * **Markdown**   (`src/content/page.md`)— Holds the page copy, anchor jump links, and how-to-obtain sections.
 * **CSS (`src/layouts/Base.astro`)** — Handles the base layout, specific styling for jump links and social links, font choice (*Newsreader*), etc. Also contains the CSS generating the cute Martian design and starfield.
