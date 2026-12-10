@@ -21,8 +21,10 @@ After cloning, you can navigate the project as follows:
   ```
 * **Run the local dev server:**
   ```bash
-  npm run dev
+  npm run dev -- --host
   ```
+    * use --host if your dev server and web browser are on different machines in the same local network (for example, if you're using the [pocket programming](https://github.com/jjayeon/pocket-programming) setup.
+
 * **Build the static output:**
   ```bash
   npm run build
